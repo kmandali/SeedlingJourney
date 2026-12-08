@@ -6,7 +6,7 @@ Seedling Journey is a free, privacy-friendly web app for people who are tracking
 
 > Seedling Journey shares general health information. It is not medical advice. Always follow your own care team's advice, and get urgent care for warning signs.
 
-🌐 **Live site:** [seedlingjourney.net]((http://seedlingjourney.net/) ---
+🌐 **Live site:** (http://seedlingjourney.net/)
 
 ## Why we built this
 
